@@ -1,0 +1,17 @@
+# Chapter index
+
+- [How to use this guide](docs/start.md)
+- [Probability as a Model](docs/01.md)
+- [Quantities, Distributions, and Limits](docs/02.md)
+- [Conditioning as a Problem-Solving Tool](docs/03.md)
+- [Discrete-Time State Evolution](docs/04.md)
+- [5. Exponential clocks and Poisson arrivals](docs/05.md)
+- [6. Markov chains in continuous time](docs/06.md)
+- [7. Renewal, regeneration, and cycle rewards](docs/07.md)
+- [8. Queueing delays, losses, and networks](docs/08.md)
+- [System reliability and repair](docs/09.md)
+- [Gaussian motion and stationary signals](docs/10.md)
+- [Monte Carlo methods and exact sampling](docs/11.md)
+- [Exact probability labs](docs/labs.md)
+- [Model-selection review](docs/review.md)
+- [Edition and sources](docs/references.md)

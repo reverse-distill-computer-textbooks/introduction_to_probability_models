@@ -1,0 +1,77 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "How to use this guide",
+    "part": "Orientation"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "Probability as a Model",
+    "part": "Foundations"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "Quantities, Distributions, and Limits",
+    "part": "Foundations"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "Conditioning as a Problem-Solving Tool",
+    "part": "Foundations"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "Discrete-Time State Evolution",
+    "part": "Stochastic models"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Exponential clocks and Poisson arrivals",
+    "part": "Stochastic models"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Markov chains in continuous time",
+    "part": "Stochastic models"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Renewal, regeneration, and cycle rewards",
+    "part": "Stochastic models"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Queueing delays, losses, and networks",
+    "part": "Applications and simulation"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "System reliability and repair",
+    "part": "Applications and simulation"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "Gaussian motion and stationary signals",
+    "part": "Applications and simulation"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "Monte Carlo methods and exact sampling",
+    "part": "Applications and simulation"
+  },
+  {
+    "file": "docs/labs.md",
+    "title": "Exact probability labs",
+    "part": "Practice and sources"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Model-selection review",
+    "part": "Practice and sources"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and sources",
+    "part": "Practice and sources"
+  }
+]

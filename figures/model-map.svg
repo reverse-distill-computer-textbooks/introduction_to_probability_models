@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 273" role="img" aria-labelledby="t d">
+<title id="t">Choose an applied probability model from the observed clock and memory</title>
+<desc id="d">Start with the observation. A fixed sampling step suggests a discrete Markov chain if state suffices. Exponential holding times suggest a continuous-time Markov chain. Independent cycles suggest a renewal model.</desc>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0l9 4-9 4z" fill="#496684"/></marker></defs>
+<rect width="740" height="273" rx="18" fill="#f3f8fd"/>
+<g stroke="#496684" stroke-width="3" fill="none" marker-end="url(#a)"><path d="M370 72L133 145"/><path d="M370 72v73"/><path d="M370 72l237 73"/></g>
+<g fill="#fff" stroke="#7691aa" stroke-width="1.5"><rect x="230" y="17" width="280" height="59" rx="11"/><rect x="18" y="157" width="222" height="87" rx="11"/><rect x="259" y="157" width="222" height="87" rx="11"/><rect x="500" y="157" width="222" height="87" rx="11"/></g>
+<g fill="#142a48" text-anchor="middle" font-family="sans-serif"><text x="370" y="52" font-size="21" font-weight="700">What makes the clock tick?</text><text x="129" y="185" font-size="17" font-weight="700">Fixed steps</text><text x="129" y="218" font-size="16">Discrete Markov chain</text><text x="370" y="185" font-size="17" font-weight="700">Exponential holds</text><text x="370" y="218" font-size="16">Continuous Markov chain</text><text x="611" y="185" font-size="17" font-weight="700">Independent cycles</text><text x="611" y="218" font-size="16">Renewal model</text></g>
+</svg>
